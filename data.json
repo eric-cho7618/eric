@@ -1,221 +1,167 @@
 {
-    "updated_at": "2026-12-10 19:59:59",
+    "updated_at": "2026-12-11 20:53:25",
     "list": [
         {
             "ticker": "472150",
             "name": "TIGER 배당커버드콜액티브",
-            "price": "14,710원",
+            "price": "13,840원",
             "dividend": "510원",
             "pay_times": "연 12회",
-            "return_1y": "+150.02%",
+            "return_1y": "150.02%",
             "sort_rate": 150.02
-        },
-        {
-            "ticker": "480040",
-            "name": "ACE 미국반도체데일리타겟커버드콜(합성)",
-            "price": "9,745원",
-            "dividend": "29원",
-            "pay_times": "연 12회",
-            "return_1y": "+50.70%",
-            "sort_rate": 50.7
-        },
-        {
-            "ticker": "0127R0",
-            "name": "RISE 미국AI클라우드인프라",
-            "price": "9,150원",
-            "dividend": "27원",
-            "pay_times": "연 12회",
-            "return_1y": "+37.40%",
-            "sort_rate": 37.400000000000006
-        },
-        {
-            "ticker": "367760",
-            "name": "RISE 네트워크인프라",
-            "price": "43,225원",
-            "dividend": "129원",
-            "pay_times": "연 12회",
-            "return_1y": "+34.70%",
-            "sort_rate": 34.7
         },
         {
             "ticker": "458730",
             "name": "TIGER 미국배당다우존스",
-            "price": "14,725원",
+            "price": "14,520원",
             "dividend": "95원",
             "pay_times": "연 12회",
             "return_1y": "32.63%",
             "sort_rate": 32.63
         },
         {
-            "ticker": "491010",
-            "name": "TIGER 글로벌AI전력인프라액티브",
-            "price": "17,450원",
-            "dividend": "52원",
+            "ticker": "0013R0",
+            "name": "RISE 테슬라미국채타겟커버드콜혼합(합성)",
+            "price": "7,230원",
+            "dividend": "21원",
             "pay_times": "연 12회",
-            "return_1y": "+32.50%",
-            "sort_rate": 32.5
+            "return_1y": "+12.60%",
+            "sort_rate": 12.6
         },
         {
-            "ticker": "0270V0",
-            "name": "PLUS 글로벌AI병목인프라액티브",
-            "price": "11,355원",
-            "dividend": "34원",
+            "ticker": "472830",
+            "name": "RISE 미국30년국채커버드콜(합성)",
+            "price": "7,540원",
+            "dividend": "22원",
             "pay_times": "연 12회",
-            "return_1y": "+31.30%",
-            "sort_rate": 31.299999999999997
+            "return_1y": "+12.10%",
+            "sort_rate": 12.1
         },
         {
-            "ticker": "0279A0",
-            "name": "KIWOOM 미국반도체TOP10커버드콜",
-            "price": "10,180원",
-            "dividend": "30원",
+            "ticker": "473330",
+            "name": "SOL 미국30년국채커버드콜(합성)",
+            "price": "7,500원",
+            "dividend": "22원",
             "pay_times": "연 12회",
-            "return_1y": "+30.40%",
-            "sort_rate": 30.4
+            "return_1y": "+11.50%",
+            "sort_rate": 11.5
         },
         {
-            "ticker": "487230",
-            "name": "KODEX 미국AI전력핵심인프라",
-            "price": "13,980원",
-            "dividend": "41원",
-            "pay_times": "연 12회",
-            "return_1y": "+29.10%",
-            "sort_rate": 29.1
-        },
-        {
-            "ticker": "166400",
-            "name": "TIGER 200커버드콜OTM",
-            "price": "20,185원",
-            "dividend": "60원",
-            "pay_times": "연 12회",
-            "return_1y": "+28.50%",
-            "sort_rate": 28.5
-        },
-        {
-            "ticker": "490590",
-            "name": "RISE 미국AI밸류체인데일리고정커버드콜",
-            "price": "9,985원",
-            "dividend": "29원",
-            "pay_times": "연 12회",
-            "return_1y": "+27.80%",
-            "sort_rate": 27.799999999999997
-        },
-        {
-            "ticker": "0176P0",
-            "name": "FOCUS AI반도체위클리고정커버드콜",
-            "price": "9,385원",
-            "dividend": "28원",
-            "pay_times": "연 12회",
-            "return_1y": "+25.70%",
-            "sort_rate": 25.7
-        },
-        {
-            "ticker": "476850",
-            "name": "KoAct 배당성장액티브",
-            "price": "17,220원",
-            "dividend": "51원",
-            "pay_times": "연 12회",
-            "return_1y": "+25.00%",
-            "sort_rate": 25.0
-        },
-        {
-            "ticker": "289480",
-            "name": "TIGER 200커버드콜",
-            "price": "11,150원",
-            "dividend": "33원",
-            "pay_times": "연 12회",
-            "return_1y": "+24.80%",
-            "sort_rate": 24.8
-        },
-        {
-            "ticker": "0111J0",
-            "name": "HANARO 증권고배당TOP3플러스",
-            "price": "10,725원",
-            "dividend": "32원",
-            "pay_times": "연 12회",
-            "return_1y": "+24.40%",
-            "sort_rate": 24.4
-        },
-        {
-            "ticker": "375270",
-            "name": "RISE 글로벌데이터센터리츠(합성)",
-            "price": "11,155원",
-            "dividend": "33원",
-            "pay_times": "연 12회",
-            "return_1y": "+24.30%",
-            "sort_rate": 24.3
-        },
-        {
-            "ticker": "487130",
-            "name": "KoAct AI인프라액티브",
-            "price": "21,870원",
-            "dividend": "65원",
-            "pay_times": "연 12회",
-            "return_1y": "+24.10%",
-            "sort_rate": 24.1
-        },
-        {
-            "ticker": "0207Z0",
-            "name": "KIWOOM 미국우주데이터센터인프라",
+            "ticker": "0094L0",
+            "name": "RISE 차이나테크TOP10위클리타겟커버드콜",
             "price": "5,450원",
             "dividend": "16원",
             "pay_times": "연 12회",
-            "return_1y": "+23.50%",
-            "sort_rate": 23.5
+            "return_1y": "+9.30%",
+            "sort_rate": 9.3
         },
         {
-            "ticker": "0219E0",
-            "name": "KODEX 200커버드콜액티브",
-            "price": "5,985원",
-            "dividend": "17원",
+            "ticker": "476550",
+            "name": "TIGER 미국30년국채커버드콜액티브(H)",
+            "price": "6,560원",
+            "dividend": "19원",
             "pay_times": "연 12회",
-            "return_1y": "+23.10%",
-            "sort_rate": 23.1
+            "return_1y": "+7.70%",
+            "sort_rate": 7.7
         },
         {
-            "ticker": "0177R0",
-            "name": "TIGER 반도체TOP10커버드콜액티브",
-            "price": "7,735원",
+            "ticker": "481060",
+            "name": "KODEX 미국30년국채타겟커버드콜(합성 H)",
+            "price": "7,265원",
+            "dividend": "21원",
+            "pay_times": "연 12회",
+            "return_1y": "+7.60%",
+            "sort_rate": 7.6
+        },
+        {
+            "ticker": "352540",
+            "name": "KODEX 일본부동산리츠(H)",
+            "price": "10,300원",
+            "dividend": "30원",
+            "pay_times": "연 12회",
+            "return_1y": "+6.80%",
+            "sort_rate": 6.800000000000001
+        },
+        {
+            "ticker": "0073X0",
+            "name": "FOCUS 알리바바미국채커버드콜혼합",
+            "price": "7,795원",
             "dividend": "23원",
             "pay_times": "연 12회",
-            "return_1y": "+23.10%",
-            "sort_rate": 23.1
+            "return_1y": "+4.50%",
+            "sort_rate": 4.5
         },
         {
-            "ticker": "498400",
-            "name": "KODEX 200타겟위클리커버드콜",
-            "price": "15,155원",
-            "dividend": "45원",
+            "ticker": "316300",
+            "name": "ACE 싱가포르리츠",
+            "price": "10,735원",
+            "dividend": "32원",
             "pay_times": "연 12회",
-            "return_1y": "+22.30%",
-            "sort_rate": 22.3
+            "return_1y": "+3.30%",
+            "sort_rate": 3.3000000000000003
         },
         {
-            "ticker": "0167B0",
-            "name": "SOL 200타겟위클리커버드콜",
-            "price": "8,725원",
-            "dividend": "26원",
-            "pay_times": "연 12회",
-            "return_1y": "+21.70%",
-            "sort_rate": 21.7
-        },
-        {
-            "ticker": "0104N0",
-            "name": "TIGER 200타겟위클리커버드콜",
-            "price": "15,920원",
-            "dividend": "47원",
-            "pay_times": "연 12회",
-            "return_1y": "+21.20%",
-            "sort_rate": 21.200000000000003
-        },
-        {
-            "ticker": "0262Y0",
-            "name": "SOL 200커버드콜액티브",
-            "price": "9,665원",
+            "ticker": "354240",
+            "name": "RISE 미국고정배당우선증권",
+            "price": "9,405원",
             "dividend": "28원",
             "pay_times": "연 12회",
-            "return_1y": "+21.10%",
-            "sort_rate": 21.099999999999998
+            "return_1y": "+3.20%",
+            "sort_rate": 3.2
+        },
+        {
+            "ticker": "0132K0",
+            "name": "PLUS 테슬라위클리커버드콜채권혼합",
+            "price": "7,475원",
+            "dividend": "22원",
+            "pay_times": "연 12회",
+            "return_1y": "+2.70%",
+            "sort_rate": 2.7
+        },
+        {
+            "ticker": "0128D0",
+            "name": "PLUS 차이나항셍테크위클리타겟커버드콜",
+            "price": "4,975원",
+            "dividend": "14원",
+            "pay_times": "연 12회",
+            "return_1y": "+2.00%",
+            "sort_rate": 2.0
+        },
+        {
+            "ticker": "429740",
+            "name": "PLUS K리츠",
+            "price": "5,195원",
+            "dividend": "15원",
+            "pay_times": "연 12회",
+            "return_1y": "+1.90%",
+            "sort_rate": 1.9
+        },
+        {
+            "ticker": "329200",
+            "name": "TIGER 리츠부동산인프라",
+            "price": "3,670원",
+            "dividend": "11원",
+            "pay_times": "연 12회",
+            "return_1y": "+1.40%",
+            "sort_rate": 1.4000000000000001
+        },
+        {
+            "ticker": "181480",
+            "name": "ACE 미국부동산리츠(합성 H)",
+            "price": "82,775원",
+            "dividend": "248원",
+            "pay_times": "연 12회",
+            "return_1y": "+1.20%",
+            "sort_rate": 1.2
+        },
+        {
+            "ticker": "0000D0",
+            "name": "TIGER 엔비디아미국채커버드콜밸런스(합성)",
+            "price": "7,200원",
+            "dividend": "21원",
+            "pay_times": "연 12회",
+            "return_1y": "0.00%",
+            "sort_rate": 0.0
         },
         {
             "ticker": "0280G0",
@@ -223,53 +169,107 @@
             "price": "9,930원",
             "dividend": "29원",
             "pay_times": "연 12회",
-            "return_1y": "+21.10%",
-            "sort_rate": 21.099999999999998
+            "return_1y": "0.00%",
+            "sort_rate": 0.0
         },
         {
-            "ticker": "0262B0",
-            "name": "TIGER 200커버드콜액티브",
-            "price": "9,365원",
-            "dividend": "28원",
+            "ticker": "0174J0",
+            "name": "DAISHIN 오피스리츠플러스",
+            "price": "7,700원",
+            "dividend": "23원",
             "pay_times": "연 12회",
-            "return_1y": "+20.20%",
-            "sort_rate": 20.2
+            "return_1y": "-0.60%",
+            "sort_rate": -0.6
         },
         {
-            "ticker": "270800",
-            "name": "RISE KQ고배당",
-            "price": "15,995원",
-            "dividend": "47원",
+            "ticker": "476800",
+            "name": "KODEX 한국부동산리츠인프라",
+            "price": "3,790원",
+            "dividend": "11원",
             "pay_times": "연 12회",
-            "return_1y": "+20.10%",
-            "sort_rate": 20.099999999999998
+            "return_1y": "-1.30%",
+            "sort_rate": -1.3
         },
         {
-            "ticker": "475720",
-            "name": "RISE 200위클리커버드콜",
-            "price": "9,155원",
+            "ticker": "475080",
+            "name": "KODEX 테슬라커버드콜채권혼합액티브",
+            "price": "7,530원",
+            "dividend": "22원",
+            "pay_times": "연 12회",
+            "return_1y": "-1.30%",
+            "sort_rate": -1.3
+        },
+        {
+            "ticker": "441680",
+            "name": "TIGER 미국나스닥100커버드콜(합성)",
+            "price": "9,165원",
             "dividend": "27원",
             "pay_times": "연 12회",
-            "return_1y": "+19.50%",
-            "sort_rate": 19.5
+            "return_1y": "-1.60%",
+            "sort_rate": -1.6
         },
         {
-            "ticker": "0281P0",
-            "name": "1Q 200커버드콜액티브",
-            "price": "9,895원",
-            "dividend": "29원",
+            "ticker": "0086C0",
+            "name": "TIGER 리츠부동산인프라10채권혼합액티브",
+            "price": "9,475원",
+            "dividend": "28원",
             "pay_times": "연 12회",
-            "return_1y": "+19.10%",
-            "sort_rate": 19.099999999999998
+            "return_1y": "-1.60%",
+            "sort_rate": -1.6
         },
         {
-            "ticker": "0190G0",
-            "name": "KODEX 반도체타겟위클리커버드콜",
-            "price": "6,175원",
-            "dividend": "18원",
+            "ticker": "490490",
+            "name": "SOL 미국배당미국채혼합50",
+            "price": "10,690원",
+            "dividend": "32원",
             "pay_times": "연 12회",
-            "return_1y": "+19.00%",
-            "sort_rate": 19.0
+            "return_1y": "-2.30%",
+            "sort_rate": -2.3000000000000003
+        },
+        {
+            "ticker": "487950",
+            "name": "KODEX 대만테크고배당다우존스",
+            "price": "10,120원",
+            "dividend": "30원",
+            "pay_times": "연 12회",
+            "return_1y": "-2.50%",
+            "sort_rate": -2.5
+        },
+        {
+            "ticker": "0040Y0",
+            "name": "SOL 팔란티어커버드콜OTM채권혼합",
+            "price": "7,410원",
+            "dividend": "22원",
+            "pay_times": "연 12회",
+            "return_1y": "-3.40%",
+            "sort_rate": -3.4000000000000004
+        },
+        {
+            "ticker": "0040X0",
+            "name": "SOL 팔란티어미국채커버드콜혼합",
+            "price": "8,810원",
+            "dividend": "26원",
+            "pay_times": "연 12회",
+            "return_1y": "-3.40%",
+            "sort_rate": -3.4000000000000004
+        },
+        {
+            "ticker": "0153P0",
+            "name": "ACE 리츠부동산인프라액티브",
+            "price": "8,675원",
+            "dividend": "26원",
+            "pay_times": "연 12회",
+            "return_1y": "-3.40%",
+            "sort_rate": -3.4000000000000004
+        },
+        {
+            "ticker": "341850",
+            "name": "TIGER 리츠부동산인프라채권",
+            "price": "4,305원",
+            "dividend": "12원",
+            "pay_times": "연 12회",
+            "return_1y": "-4.60%",
+            "sort_rate": -4.6000000000000005
         }
     ]
 }
