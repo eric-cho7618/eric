@@ -1,10 +1,10 @@
 {
-    "updated_at": "2026-12-30 12:13:02",
+    "updated_at": "2026-12-31 12:21:34",
     "list": [
         {
             "ticker": "472150",
             "name": "TIGER 배당커버드콜액티브",
-            "price": "13,830원",
+            "price": "13,875원",
             "dividend": "510원",
             "pay_times": "연 12회",
             "return_1y": "150.02%",
@@ -13,236 +13,182 @@
         {
             "ticker": "458730",
             "name": "TIGER 미국배당다우존스",
-            "price": "14,905원",
+            "price": "14,850원",
             "dividend": "95원",
             "pay_times": "연 12회",
             "return_1y": "+32.63%",
             "sort_rate": 32.63
         },
         {
-            "ticker": "0094L0",
-            "name": "RISE 차이나테크TOP10위클리타겟커버드콜",
-            "price": "5,460원",
-            "dividend": "16원",
+            "ticker": "0150K0",
+            "name": "KoAct 수소전력ESS인프라액티브",
+            "price": "9,830원",
+            "dividend": "29원",
             "pay_times": "연 12회",
-            "return_1y": "+18.70%",
-            "sort_rate": 18.700000000000003
+            "return_1y": "+26.10%",
+            "sort_rate": 26.099999999999998
         },
         {
-            "ticker": "429740",
-            "name": "PLUS K리츠",
-            "price": "5,255원",
-            "dividend": "15원",
+            "ticker": "0198A0",
+            "name": "KIWOOM 코스닥150커버드콜액티브",
+            "price": "6,410원",
+            "dividend": "19원",
             "pay_times": "연 12회",
-            "return_1y": "+17.40%",
-            "sort_rate": 17.4
+            "return_1y": "+24.00%",
+            "sort_rate": 24.0
+        },
+        {
+            "ticker": "0284X0",
+            "name": "KODEX 코스닥150커버드콜액티브",
+            "price": "10,525원",
+            "dividend": "31원",
+            "pay_times": "연 12회",
+            "return_1y": "+21.80%",
+            "sort_rate": 21.8
+        },
+        {
+            "ticker": "0094L0",
+            "name": "RISE 차이나테크TOP10위클리타겟커버드콜",
+            "price": "5,445원",
+            "dividend": "16원",
+            "pay_times": "연 12회",
+            "return_1y": "+15.90%",
+            "sort_rate": 15.9
+        },
+        {
+            "ticker": "0223A0",
+            "name": "RISE 코스닥커버드콜액티브",
+            "price": "7,945원",
+            "dividend": "23원",
+            "pay_times": "연 12회",
+            "return_1y": "+14.00%",
+            "sort_rate": 14.0
+        },
+        {
+            "ticker": "270800",
+            "name": "RISE KQ고배당",
+            "price": "17,615원",
+            "dividend": "52원",
+            "pay_times": "연 12회",
+            "return_1y": "+13.50%",
+            "sort_rate": 13.5
         },
         {
             "ticker": "497780",
             "name": "KoAct 미국천연가스인프라액티브",
-            "price": "9,615원",
+            "price": "9,610원",
             "dividend": "28원",
             "pay_times": "연 12회",
-            "return_1y": "+13.70%",
-            "sort_rate": 13.700000000000001
+            "return_1y": "+13.20%",
+            "sort_rate": 13.200000000000001
         },
         {
-            "ticker": "489030",
-            "name": "PLUS 고배당주위클리커버드콜",
-            "price": "5,445원",
-            "dividend": "16원",
-            "pay_times": "연 4회",
-            "return_1y": "+13.00%",
-            "sort_rate": 13.0
-        },
-        {
-            "ticker": "192720",
-            "name": "파워 고배당저변동성",
-            "price": "54,355원",
-            "dividend": "163원",
+            "ticker": "290080",
+            "name": "RISE 200고배당커버드콜ATM",
+            "price": "7,565원",
+            "dividend": "22원",
             "pay_times": "연 12회",
             "return_1y": "+12.70%",
             "sort_rate": 12.7
         },
         {
+            "ticker": "0174J0",
+            "name": "DAISHIN 오피스리츠플러스",
+            "price": "7,860원",
+            "dividend": "23원",
+            "pay_times": "연 12회",
+            "return_1y": "+11.60%",
+            "sort_rate": 11.6
+        },
+        {
+            "ticker": "489030",
+            "name": "PLUS 고배당주위클리커버드콜",
+            "price": "5,430원",
+            "dividend": "16원",
+            "pay_times": "연 4회",
+            "return_1y": "+10.20%",
+            "sort_rate": 10.2
+        },
+        {
+            "ticker": "192720",
+            "name": "파워 고배당저변동성",
+            "price": "54,210원",
+            "dividend": "162원",
+            "pay_times": "연 12회",
+            "return_1y": "+10.00%",
+            "sort_rate": 10.0
+        },
+        {
+            "ticker": "429740",
+            "name": "PLUS K리츠",
+            "price": "5,215원",
+            "dividend": "15원",
+            "pay_times": "연 12회",
+            "return_1y": "+9.70%",
+            "sort_rate": 9.7
+        },
+        {
             "ticker": "402970",
             "name": "ACE 미국배당다우존스",
-            "price": "15,210원",
+            "price": "15,140원",
             "dividend": "45원",
             "pay_times": "연 12회",
-            "return_1y": "+12.00%",
-            "sort_rate": 12.0
+            "return_1y": "+7.30%",
+            "sort_rate": 7.3
         },
         {
-            "ticker": "0198A0",
-            "name": "KIWOOM 코스닥150커버드콜액티브",
-            "price": "6,335원",
-            "dividend": "19원",
+            "ticker": "445910",
+            "name": "TIGER MKF배당귀족",
+            "price": "22,300원",
+            "dividend": "66원",
             "pay_times": "연 12회",
-            "return_1y": "+12.00%",
-            "sort_rate": 12.0
+            "return_1y": "+7.20%",
+            "sort_rate": 7.199999999999999
         },
         {
-            "ticker": "0115C0",
-            "name": "RISE 미국고배당다우존스TOP10",
-            "price": "11,215원",
-            "dividend": "33원",
+            "ticker": "0101N0",
+            "name": "RISE AI전력인프라",
+            "price": "16,770원",
+            "dividend": "50원",
             "pay_times": "연 12회",
-            "return_1y": "+11.30%",
-            "sort_rate": 11.299999999999999
+            "return_1y": "+6.90%",
+            "sort_rate": 6.8999999999999995
         },
         {
-            "ticker": "290080",
-            "name": "RISE 200고배당커버드콜ATM",
-            "price": "7,550원",
-            "dividend": "22원",
+            "ticker": "269420",
+            "name": "KODEX S&P글로벌인프라(합성)",
+            "price": "21,815원",
+            "dividend": "65원",
             "pay_times": "연 12회",
-            "return_1y": "+10.70%",
-            "sort_rate": 10.700000000000001
+            "return_1y": "+6.70%",
+            "sort_rate": 6.7
         },
         {
-            "ticker": "0150K0",
-            "name": "KoAct 수소전력ESS인프라액티브",
-            "price": "9,680원",
-            "dividend": "29원",
+            "ticker": "251590",
+            "name": "PLUS 고배당저변동50",
+            "price": "16,730원",
+            "dividend": "50원",
             "pay_times": "연 12회",
-            "return_1y": "+10.40%",
-            "sort_rate": 10.4
+            "return_1y": "+6.60%",
+            "sort_rate": 6.6000000000000005
         },
         {
-            "ticker": "276970",
-            "name": "KODEX 미국S&P500배당귀족커버드콜(합성 H)",
-            "price": "8,065원",
-            "dividend": "24원",
+            "ticker": "0086C0",
+            "name": "TIGER 리츠부동산인프라10채권혼합액티브",
+            "price": "9,580원",
+            "dividend": "28원",
             "pay_times": "연 12회",
-            "return_1y": "+9.40%",
-            "sort_rate": 9.399999999999999
-        },
-        {
-            "ticker": "270800",
-            "name": "RISE KQ고배당",
-            "price": "17,540원",
-            "dividend": "52원",
-            "pay_times": "연 12회",
-            "return_1y": "+9.20%",
-            "sort_rate": 9.200000000000001
-        },
-        {
-            "ticker": "489250",
-            "name": "KODEX 미국배당다우존스",
-            "price": "12,850원",
-            "dividend": "38원",
-            "pay_times": "연 12회",
-            "return_1y": "+8.60%",
-            "sort_rate": 8.6
-        },
-        {
-            "ticker": "0004G0",
-            "name": "1Q 미국배당TOP30",
-            "price": "8,785원",
-            "dividend": "26원",
-            "pay_times": "연 12회",
-            "return_1y": "+8.60%",
-            "sort_rate": 8.6
-        },
-        {
-            "ticker": "352540",
-            "name": "KODEX 일본부동산리츠(H)",
-            "price": "11,070원",
-            "dividend": "33원",
-            "pay_times": "연 12회",
-            "return_1y": "+8.20%",
-            "sort_rate": 8.2
-        },
-        {
-            "ticker": "446720",
-            "name": "SOL 미국배당다우존스",
-            "price": "13,630원",
-            "dividend": "40원",
-            "pay_times": "연 12회",
-            "return_1y": "+8.10%",
-            "sort_rate": 8.100000000000001
-        },
-        {
-            "ticker": "483290",
-            "name": "KODEX 미국배당다우존스타겟커버드콜",
-            "price": "9,970원",
-            "dividend": "29원",
-            "pay_times": "연 12회",
-            "return_1y": "+8.10%",
-            "sort_rate": 8.100000000000001
+            "return_1y": "+6.30%",
+            "sort_rate": 6.3
         },
         {
             "ticker": "458760",
             "name": "TIGER 미국배당다우존스타겟커버드콜2호",
-            "price": "10,680원",
-            "dividend": "32원",
-            "pay_times": "연 12회",
-            "return_1y": "+8.00%",
-            "sort_rate": 8.0
-        },
-        {
-            "ticker": "0008S0",
-            "name": "TIGER 미국배당다우존스타겟데일리커버드콜",
-            "price": "9,570원",
-            "dividend": "28원",
-            "pay_times": "연 12회",
-            "return_1y": "+7.90%",
-            "sort_rate": 7.9
-        },
-        {
-            "ticker": "429000",
-            "name": "TIGER 미국S&P500배당귀족",
-            "price": "13,375원",
-            "dividend": "40원",
-            "pay_times": "연 12회",
-            "return_1y": "+7.90%",
-            "sort_rate": 7.9
-        },
-        {
-            "ticker": "0284X0",
-            "name": "KODEX 코스닥150커버드콜액티브",
-            "price": "10,375원",
+            "price": "10,660원",
             "dividend": "31원",
             "pay_times": "연 12회",
-            "return_1y": "+7.30%",
-            "sort_rate": 7.3
-        },
-        {
-            "ticker": "0089C0",
-            "name": "KODEX 미국S&P500변동성확대시커버드콜",
-            "price": "10,390원",
-            "dividend": "31원",
-            "pay_times": "연 12회",
-            "return_1y": "+7.30%",
-            "sort_rate": 7.3
-        },
-        {
-            "ticker": "458750",
-            "name": "TIGER 미국배당다우존스타겟커버드콜1호",
-            "price": "12,770원",
-            "dividend": "38원",
-            "pay_times": "연 12회",
-            "return_1y": "+7.10%",
-            "sort_rate": 7.1
-        },
-        {
-            "ticker": "0086B0",
-            "name": "TIGER 리츠부동산인프라TOP10액티브",
-            "price": "8,875원",
-            "dividend": "26원",
-            "pay_times": "연 12회",
-            "return_1y": "+6.80%",
-            "sort_rate": 6.800000000000001
-        },
-        {
-            "ticker": "211900",
-            "name": "KODEX 코리아배당성장",
-            "price": "25,960원",
-            "dividend": "77원",
-            "pay_times": "연 12회",
-            "return_1y": "+6.20%",
-            "sort_rate": 6.2
+            "return_1y": "+6.10%",
+            "sort_rate": 6.1
         },
         {
             "ticker": "0040X0",
@@ -254,22 +200,76 @@
             "sort_rate": 6.1
         },
         {
-            "ticker": "0153X0",
-            "name": "PLUS 미국고배당주액티브",
-            "price": "10,795원",
-            "dividend": "32원",
-            "pay_times": "연 4회",
-            "return_1y": "+6.10%",
-            "sort_rate": 6.1
-        },
-        {
-            "ticker": "490600",
-            "name": "RISE 미국배당100데일리고정커버드콜",
-            "price": "8,495원",
-            "dividend": "25원",
+            "ticker": "0115C0",
+            "name": "RISE 미국고배당다우존스TOP10",
+            "price": "11,155원",
+            "dividend": "33원",
             "pay_times": "연 12회",
             "return_1y": "+5.90%",
             "sort_rate": 5.8999999999999995
+        },
+        {
+            "ticker": "213630",
+            "name": "PLUS 미국다우존스고배당주(합성 H)",
+            "price": "20,115원",
+            "dividend": "60원",
+            "pay_times": "연 4회",
+            "return_1y": "+5.80%",
+            "sort_rate": 5.8
+        },
+        {
+            "ticker": "446720",
+            "name": "SOL 미국배당다우존스",
+            "price": "13,595원",
+            "dividend": "40원",
+            "pay_times": "연 12회",
+            "return_1y": "+5.50%",
+            "sort_rate": 5.5
+        },
+        {
+            "ticker": "322410",
+            "name": "HANARO K고배당",
+            "price": "20,890원",
+            "dividend": "62원",
+            "pay_times": "연 12회",
+            "return_1y": "+5.50%",
+            "sort_rate": 5.5
+        },
+        {
+            "ticker": "0004G0",
+            "name": "1Q 미국배당TOP30",
+            "price": "8,755원",
+            "dividend": "26원",
+            "pay_times": "연 12회",
+            "return_1y": "+5.20%",
+            "sort_rate": 5.2
+        },
+        {
+            "ticker": "489250",
+            "name": "KODEX 미국배당다우존스",
+            "price": "12,805원",
+            "dividend": "38원",
+            "pay_times": "연 12회",
+            "return_1y": "+5.10%",
+            "sort_rate": 5.1
+        },
+        {
+            "ticker": "354240",
+            "name": "RISE 미국고정배당우선증권",
+            "price": "8,830원",
+            "dividend": "26원",
+            "pay_times": "연 12회",
+            "return_1y": "+5.10%",
+            "sort_rate": 5.1
+        },
+        {
+            "ticker": "429000",
+            "name": "TIGER 미국S&P500배당귀족",
+            "price": "13,335원",
+            "dividend": "40원",
+            "pay_times": "연 12회",
+            "return_1y": "+4.90%",
+            "sort_rate": 4.9
         }
     ]
 }
